@@ -1,0 +1,64 @@
+<svg viewBox="0 0 860 460" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#e5e5e5"/>
+    </marker>
+    <marker id="arrY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f9ffbd"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="458" rx="16" fill="#0a0a0a" stroke="#27272a"/>
+  <text x="32" y="46" font-size="20" font-weight="700" fill="#f4f4f4">The layer under the promotion gate</text>
+  <text x="32" y="68" font-size="12.5" fill="#9ca3af">Behavioral testing proves the happy path; this suite proves the hostile one</text>
+
+  <!-- pipeline -->
+  <rect x="32" y="100" width="180" height="76" rx="12" fill="#18181b" stroke="#3f3f46"/>
+  <text x="122" y="132" font-size="13.5" font-weight="700" fill="#e5e5e5" text-anchor="middle">MCP server</text>
+  <text x="122" y="152" font-size="12" fill="#9ca3af" text-anchor="middle">release candidate</text>
+
+  <path d="M 212 138 L 256 138" stroke="#e5e5e5" stroke-width="1.8" marker-end="url(#arrL)"/>
+
+  <rect x="258" y="100" width="240" height="76" rx="12" fill="#18181b" stroke="#3f3f46"/>
+  <text x="378" y="126" font-size="13.5" font-weight="700" fill="#e5e5e5" text-anchor="middle">Behavioral gate</text>
+  <text x="378" y="146" font-size="11.5" fill="#9ca3af" text-anchor="middle">cross-client evals on real ChatGPT/Claude</text>
+  <text x="378" y="164" font-size="11" font-weight="600" fill="#71717a" text-anchor="middle">exists today, and it is the right first gate</text>
+
+  <path d="M 498 138 L 542 138" stroke="#e5e5e5" stroke-width="1.8" marker-end="url(#arrL)"/>
+
+  <rect x="544" y="100" width="240" height="76" rx="12" fill="#f9ffbd"/>
+  <text x="664" y="126" font-size="13.5" font-weight="700" fill="#0a0a0a" text-anchor="middle">Adversarial gate</text>
+  <text x="664" y="146" font-size="11.5" fill="#3f3f2e" text-anchor="middle">this suite: hostile traffic, hostile metadata</text>
+  <text x="664" y="164" font-size="11" font-weight="600" fill="#57573f" text-anchor="middle">the missing layer, same pipeline, one flag</text>
+
+  <path d="M 664 176 L 664 206" stroke="#f9ffbd" stroke-width="1.8" marker-end="url(#arrY)"/>
+  <rect x="544" y="208" width="240" height="54" rx="12" fill="#18181b" stroke="#f9ffbd"/>
+  <text x="664" y="231" font-size="12.5" font-weight="700" fill="#f9ffbd" text-anchor="middle">promote: production · marketplace</text>
+  <text x="664" y="250" font-size="11" fill="#9ca3af" text-anchor="middle">"hosted here means hardened by default"</text>
+
+  <!-- suite modules -->
+  <rect x="32" y="208" width="466" height="54" rx="12" fill="#18181b" stroke="#3f3f46"/>
+  <text x="52" y="231" font-size="12" font-weight="700" fill="#e5e5e5">Suite modules</text>
+  <text x="52" y="250" font-size="11.5" fill="#9ca3af">payload-corpus engine · tool-metadata scanner · hostile-client driver</text>
+
+  <!-- four attack surfaces -->
+  <text x="32" y="300" font-size="13" font-weight="700" fill="#d97757">Four surfaces the happy path never exercises</text>
+
+  <rect x="32" y="314" width="388" height="50" rx="10" fill="#0a0a0a" stroke="#d97757"/>
+  <text x="48" y="335" font-size="12" font-weight="700" fill="#d97757">1 · schema edges in</text>
+  <text x="48" y="352" font-size="11" fill="#a1a1aa">draft-07 vs 2020-12 quirks, nested unions, empty-vs-missing auth</text>
+
+  <rect x="440" y="314" width="388" height="50" rx="10" fill="#0a0a0a" stroke="#d97757"/>
+  <text x="456" y="335" font-size="12" font-weight="700" fill="#d97757">2 · injection out</text>
+  <text x="456" y="352" font-size="11" fill="#a1a1aa">tool names, descriptions, outputs are prompt input to the model</text>
+
+  <rect x="32" y="374" width="388" height="50" rx="10" fill="#0a0a0a" stroke="#d97757"/>
+  <text x="48" y="395" font-size="12" font-weight="700" fill="#d97757">3 · hostile clients</text>
+  <text x="48" y="412" font-size="11" fill="#a1a1aa">out-of-order calls, replays, concurrency, oversized payloads</text>
+
+  <rect x="440" y="374" width="388" height="50" rx="10" fill="#0a0a0a" stroke="#d97757"/>
+  <text x="456" y="395" font-size="12" font-weight="700" fill="#d97757">4 · spec-violation hardening</text>
+  <text x="456" y="412" font-size="11" fill="#a1a1aa">JSON-RPC fuzz: unknown methods, malformed ids, version skew</text>
+
+  <text x="32" y="446" font-size="11.5" fill="#71717a">Design note for the MCP ecosystem · worked example: a hosting platform's promotion pipeline · July 2026</text>
+</svg>
