@@ -49,4 +49,4 @@ Public materials this note is grounded in (as of July 2026):
 
 ---
 
-**Author:** Ronneil "N" Petterson, engineering leader, hands-on with agents; operates a paid, remote MCP server in production. Manila. [beforeoafterm.io](https://beforeoafterm.io) · [LinkedIn](https://linkedin.com/in/beforeoafterm) · Related: [broker-copilot](https://github.com/beforeoafterm/broker-copilot), a 13-agent adversarial review method in the same spirit.
+**Author:** Ronneil "N" Petterson, engineering leader, hands-on with agents; operates a paid, remote MCP server in production. Manila. [beforeoafterm-io.vercel.app](https://beforeoafterm-io.vercel.app) · [LinkedIn](https://linkedin.com/in/beforeoafterm) · Related: [broker-copilot](https://github.com/beforeoafterm/broker-copilot), a 13-agent adversarial review method in the same spirit.
